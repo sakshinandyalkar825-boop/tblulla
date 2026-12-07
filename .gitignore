@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Nested duplicate backup directory
+/TBLULLA/
+
+# Build outputs & archives
+dist/
+.dist/
+build/
+*.zip
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Vite temp files
+vite.config.ts.timestamp-*
+
+# Database backups
+tb_lulla_firestore_backup.json
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db

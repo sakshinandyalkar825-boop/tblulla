@@ -1,0 +1,15 @@
+{
+  "name": "tb-lulla-root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "concurrently -n \"CLIENT,ADMIN\" -c \"cyan,magenta\" \"npm run start:client\" \"npm run start:admin\"",
+    "start:client": "npm --prefix tb_client run dev",
+    "start:admin": "npm --prefix tb_admin start",
+    "dev": "npm start",
+    "build": "npm --prefix tb_client run build && npm --prefix tb_admin run build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
